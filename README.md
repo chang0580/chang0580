@@ -1,15 +1,15 @@
 <div align="center">
 
-# 🏮 안녕하세요, 박창근입니다
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5418,50:7c3a3e,100:681d5c&height=220&section=header&text=ChangGeun%20Park&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Backend%20%C2%B7%20AI%20Developer&descSize=22&descAlignY=62&animation=fadeIn" width="100%" alt="ChangGeun Park — Backend · AI Developer" />
 
 **조선대학교 전자공학부 지능IoT 전공** · AI 응용 프로젝트 과정
 
 도트 마을이 있는 블로그 **Blogville**을 AI와 함께 기획하고 직접 운영하고,<br/>
-팀 **심청이**에서 시각장애인용 AI 옷 코디 에이전트의 **내 옷장(RAG) · 화장 확인 · 날씨**를 맡았어요.
+팀 **인당수의 밤**에서 시각장애인용 AI 옷 코디 에이전트 **심청이**의 **내 옷장(RAG) · 화장 확인 · 날씨**를 맡았어요.
 
 [![Blogville](https://img.shields.io/badge/Blogville-바로가기-ffb347?style=for-the-badge&logo=googlechrome&logoColor=white)](https://unqiuepcg.java21.net)
 [![Blogville Org](https://img.shields.io/badge/Org-Blogville-1b1530?style=for-the-badge&logo=github&logoColor=white)](https://github.com/handsomeguen)
-[![fashion-agent-team](https://img.shields.io/badge/Team-심청이-1e3a8a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fashion-agent-team)
+[![fashion-agent-team](https://img.shields.io/badge/Team-인당수의_밤-1e3a8a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fashion-agent-team)
 
 </div>
 
@@ -28,7 +28,7 @@
   <h2>👕 심청이 · 패션 에이전트</h2>
   <p><strong>말로 묻고, 카메라로 확인하는 시각장애인용 AI 옷 코디 에이전트</strong></p>
   <p>"설명해 주는 앱은 있었지만, 골라 주는 앱은 없었습니다."</p>
-  <p>📅 2026.10.27 ~ 2026.11.20 · 👥 팀 심청이(3명) · 🎤 조선대 2026 IT Festival 캡스톤디자인 경진대회 발표</p>
+  <p>📅 2026.10.27 ~ 2026.11.20 · 👥 팀 인당수의 밤(3명) · 🎤 조선대 AI부트캠프사업단 프로젝트 경진대회</p>
 </div>
 
 <p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/charts/1122b-effort-hero.png" width="100%" alt="25일 동안 모델 학습 176시간 이상, 눈 화장 반복 학습 396판, 비교한 모델·방식 109가지, 머지한 PR 299개, 커밋 811개, 테스트 578개"/></p>
@@ -66,13 +66,13 @@
 <details>
 <summary><b>🏗 아키텍처 · ERD 보기</b></summary>
 <br/>
-<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/architecture-v8.png" width="100%" alt="심청이 아키텍처"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/architecture-v10.png" width="100%" alt="심청이 아키텍처"/></p>
 
 - 폰 앱 → Tailscale Funnel → Nginx → gateway → agent → MCP 서버들
 - **젯슨 오린 나노 8GB 두 대**에 나눠 Docker Compose로 상시 운영해요. 한 대는 gateway·agent·일정·옷장·DB, 다른 한 대는 옷 상태·얼굴·날씨 MCP와 모델 학습을 맡아요
 - MCP 서버는 데이터만 돌려주고, 판단은 agent가 맡아요
 
-<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/erd-v7.png" width="100%" alt="심청이 ERD"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/erd-v14-designer.png" width="100%" alt="심청이 ERD"/></p>
 
 - 서비스마다 스키마 하나(account · schedule · closet), 표 11개, BCNF까지 정규화
 
@@ -126,3 +126,7 @@
 
 - 🏮 Blogville 운영: Git Flow, 블루-그린 무중단 배포, 배포마다 릴리스 노트
 - 📚 정보처리기사 준비 중
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5418,50:7c3a3e,100:681d5c&height=100&section=footer" width="100%" alt="" />
