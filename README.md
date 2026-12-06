@@ -66,7 +66,7 @@
 <details>
 <summary><b>🏗 아키텍처 · ERD 보기</b></summary>
 <br/>
-<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/architecture-v10.png" width="100%" alt="심청이 아키텍처"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/fashion-agent-team/.github/main/profile/images/architecture-v11.png" width="100%" alt="심청이 아키텍처"/></p>
 
 - 폰 앱 → Tailscale Funnel → Nginx → gateway → agent → MCP 서버들
 - **젯슨 오린 나노 8GB 두 대**에 나눠 Docker Compose로 상시 운영해요. 한 대는 gateway·agent·일정·옷장·DB, 다른 한 대는 옷 상태·얼굴·날씨 MCP와 모델 학습을 맡아요
@@ -126,6 +126,12 @@
 
 - 🏮 Blogville 운영: Git Flow, 블루-그린 무중단 배포, 배포마다 릴리스 노트
 - 📚 정보처리기사 준비 중
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chang0580&hide_border=true&background=0d1117&ring=d97706&fire=f59e0b&currStreakLabel=f3ebdd&sideLabels=a9b1d1&dates=8b949e&stroke=30363d&currStreakNum=ffffff&sideNums=ffffff" alt="ChangGeun Park GitHub Streak" />
+</div>
 
 <br/>
 
